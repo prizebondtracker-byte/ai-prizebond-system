@@ -7,7 +7,7 @@ from collections import defaultdict
 import time
 
 # 🔥 FIREBASE INIT
-cred = credentials.Certificate("firebase_key.json")
+cred = credentials.Certificate("serviceAccountKey.json")
 firebase_admin.initialize_app(cred)
 db = firestore.client()
 
